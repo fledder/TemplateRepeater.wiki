@@ -24,3 +24,4 @@ I'm always open to pull requests, though I may be a bit slow. Things I haven't g
 * Error checking of some sort for missing / extra variables
 * Loading the file when you open it rather than having a Parse button
 * Testing
+* Better escaping of delimiters in code
